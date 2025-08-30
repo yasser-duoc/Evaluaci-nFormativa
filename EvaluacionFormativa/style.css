@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #00f7ffb9;
+  color: #333;
+}
+header{
+    background: #4CAF50;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+h2{
+    color: #07429b;
+}
+main{
+    padding: 20px;
+}
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+}
